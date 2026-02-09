@@ -1,4 +1,4 @@
-# 🎴 Simple Card UI Project
+# 🎴 Simple Card UIooo Project
 
 A simple and clean **Card Design project** built using **HTML and CSS only**.  
 This project focuses on layout, styling, and responsive design without using any JavaScript.
